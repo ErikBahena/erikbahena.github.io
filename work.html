@@ -1,0 +1,356 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Work by Erik Bahena — Case Studies</title>
+<meta name="description" content="Case studies by Seattle software engineer Erik Bahena: live video transcoding, toMp4.js, an accessible HLS player, live AI captions, GPU infrastructure.">
+<meta name="author" content="Erik Bahena">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; style-src 'self'; img-src 'self'; font-src 'self'; manifest-src 'self'; base-uri 'none'; form-action 'none'; upgrade-insecure-requests">
+<meta name="referrer" content="strict-origin-when-cross-origin">
+<meta name="color-scheme" content="light dark">
+<meta name="theme-color" content="#f1f1ef" media="(prefers-color-scheme: light)">
+<meta name="theme-color" content="#1b1a1a" media="(prefers-color-scheme: dark)">
+<link rel="preload" href="/assets/atkinson-hyperlegible-next.18b2a1a39a.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="/assets/site.2c8271255c.css">
+<link rel="icon" href="/favicon.ico" sizes="16x16 32x32 48x48">
+<link rel="apple-touch-icon" href="/apple-touch-icon.png">
+<link rel="describedby" href="/llms.txt">
+<link rel="canonical" href="https://erikbahena.github.io/work">
+<link rel="alternate" type="text/markdown" href="/work.md">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://erikbahena.github.io/work">
+<meta property="og:title" content="Work by Erik Bahena — Case Studies">
+<meta property="og:description" content="Case studies by Seattle software engineer Erik Bahena: live video transcoding, toMp4.js, an accessible HLS player, live AI captions, GPU infrastructure.">
+<meta property="og:site_name" content="Erik Bahena">
+<meta property="og:locale" content="en_US">
+<meta property="og:image" content="https://erikbahena.github.io/og/erik-bahena.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Erik Bahena, Full Stack Software Engineer">
+<meta name="twitter:card" content="summary_large_image">
+<script type="application/ld+json">
+{
+ "@context": "https://schema.org",
+ "@graph": [
+  {
+   "@type": "WebSite",
+   "@id": "https://erikbahena.github.io/#website",
+   "url": "https://erikbahena.github.io/",
+   "name": "Erik Bahena",
+   "inLanguage": "en-US",
+   "publisher": {
+    "@id": "https://erikbahena.github.io/#person"
+   }
+  },
+  {
+   "@type": "Person",
+   "@id": "https://erikbahena.github.io/#person",
+   "name": "Erik Bahena",
+   "givenName": "Erik",
+   "familyName": "Bahena",
+   "url": "https://erikbahena.github.io/",
+   "image": {
+    "@id": "https://erikbahena.github.io/#portrait"
+   },
+   "jobTitle": "Full Stack Software Engineer",
+   "description": "Erik Bahena, a Seattle software engineer since 2022, builds live video streaming, speech recognition and AI systems in Rust, TypeScript and Python.",
+   "worksFor": {
+    "@id": "https://erikbahena.github.io/#invintus-media"
+   },
+   "hasOccupation": {
+    "@type": "Occupation",
+    "name": "Full Stack Software Engineer",
+    "occupationalCategory": "15-1252.00",
+    "occupationLocation": {
+     "@type": "City",
+     "name": "Seattle",
+     "sameAs": "https://www.wikidata.org/wiki/Q5083"
+    }
+   },
+   "address": {
+    "@type": "PostalAddress",
+    "addressLocality": "Seattle",
+    "addressRegion": "WA",
+    "addressCountry": "US"
+   },
+   "alumniOf": {
+    "@type": "EducationalOrganization",
+    "name": "Bloom Institute of Technology (formerly Lambda School)",
+    "url": "https://www.bloomtech.com/",
+    "sameAs": "https://www.wikidata.org/wiki/Q104865504"
+   },
+   "knowsLanguage": [
+    "en",
+    "es"
+   ],
+   "knowsAbout": [
+    {
+     "@type": "Thing",
+     "name": "Rust",
+     "sameAs": "https://www.wikidata.org/wiki/Q575650"
+    },
+    {
+     "@type": "Thing",
+     "name": "TypeScript",
+     "sameAs": "https://www.wikidata.org/wiki/Q978185"
+    },
+    {
+     "@type": "Thing",
+     "name": "Python",
+     "sameAs": "https://www.wikidata.org/wiki/Q28865"
+    },
+    {
+     "@type": "Thing",
+     "name": "Streaming media",
+     "sameAs": "https://www.wikidata.org/wiki/Q220499"
+    },
+    {
+     "@type": "Thing",
+     "name": "Speech recognition",
+     "sameAs": "https://www.wikidata.org/wiki/Q189436"
+    },
+    {
+     "@type": "Thing",
+     "name": "Closed captioning",
+     "sameAs": "https://www.wikidata.org/wiki/Q2367247"
+    },
+    {
+     "@type": "Thing",
+     "name": "HLS"
+    },
+    {
+     "@type": "Thing",
+     "name": "FFmpeg"
+    },
+    {
+     "@type": "Thing",
+     "name": "GStreamer"
+    },
+    {
+     "@type": "Thing",
+     "name": "WebRTC"
+    },
+    {
+     "@type": "Thing",
+     "name": "Transcoding"
+    },
+    {
+     "@type": "Thing",
+     "name": "Accessibility (WCAG)"
+    },
+    {
+     "@type": "Thing",
+     "name": "Kubernetes"
+    },
+    {
+     "@type": "Thing",
+     "name": "AWS"
+    },
+    {
+     "@type": "Thing",
+     "name": "React"
+    },
+    {
+     "@type": "Thing",
+     "name": "Node.js"
+    },
+    {
+     "@type": "Thing",
+     "name": "PostgreSQL"
+    },
+    {
+     "@type": "Thing",
+     "name": "LLMs"
+    },
+    {
+     "@type": "Thing",
+     "name": "AI agents"
+    },
+    {
+     "@type": "Thing",
+     "name": "Model Context Protocol (MCP)"
+    },
+    {
+     "@type": "Thing",
+     "name": "Model inference"
+    }
+   ],
+   "sameAs": [
+    "https://github.com/ErikBahena",
+    "https://www.linkedin.com/in/erikbahena",
+    "https://huggingface.co/ErikBahena",
+    "https://www.npmjs.com/~erikbahena",
+    "https://dev.to/erik_bahena_b5bca11016e1a",
+    "https://medium.com/@erikjbahena",
+    "https://apify.com/erikjbahena"
+   ]
+  },
+  {
+   "@type": "ImageObject",
+   "@id": "https://erikbahena.github.io/#portrait",
+   "url": "https://erikbahena.github.io/images/erik-bahena.jpg",
+   "contentUrl": "https://erikbahena.github.io/images/erik-bahena.jpg",
+   "width": 800,
+   "height": 800,
+   "caption": "Erik Bahena"
+  },
+  {
+   "@type": "Organization",
+   "@id": "https://erikbahena.github.io/#invintus-media",
+   "name": "Invintus Media",
+   "legalName": "Invintus Media, LLC",
+   "url": "https://www.invintus.com/"
+  },
+  {
+   "@id": "https://erikbahena.github.io/work#webpage",
+   "url": "https://erikbahena.github.io/work",
+   "name": "Work by Erik Bahena — Case Studies",
+   "description": "Case studies by Seattle software engineer Erik Bahena: live video transcoding, toMp4.js, an accessible HLS player, live AI captions, GPU infrastructure.",
+   "isPartOf": {
+    "@id": "https://erikbahena.github.io/#website"
+   },
+   "inLanguage": "en-US",
+   "dateModified": "2026-12-18",
+   "@type": "CollectionPage",
+   "about": {
+    "@id": "https://erikbahena.github.io/#person"
+   },
+   "hasPart": [
+    {
+     "@type": "TechArticle",
+     "@id": "https://erikbahena.github.io/work/live-hls-transcoder#article",
+     "headline": "Live video transcoding service",
+     "url": "https://erikbahena.github.io/work/live-hls-transcoder",
+     "author": {
+      "@id": "https://erikbahena.github.io/#person"
+     }
+    },
+    {
+     "@type": "TechArticle",
+     "@id": "https://erikbahena.github.io/work/tomp4#article",
+     "headline": "toMp4.js",
+     "url": "https://erikbahena.github.io/work/tomp4",
+     "author": {
+      "@id": "https://erikbahena.github.io/#person"
+     }
+    },
+    {
+     "@type": "TechArticle",
+     "@id": "https://erikbahena.github.io/work/accessible-hls-player#article",
+     "headline": "Embeddable HLS video player",
+     "url": "https://erikbahena.github.io/work/accessible-hls-player",
+     "author": {
+      "@id": "https://erikbahena.github.io/#person"
+     }
+    },
+    {
+     "@type": "TechArticle",
+     "@id": "https://erikbahena.github.io/work/live-ai-captioning#article",
+     "headline": "Live AI captioning and speech recognition",
+     "url": "https://erikbahena.github.io/work/live-ai-captioning",
+     "author": {
+      "@id": "https://erikbahena.github.io/#person"
+     }
+    },
+    {
+     "@type": "TechArticle",
+     "@id": "https://erikbahena.github.io/work/gpu-kubernetes-platform#article",
+     "headline": "On-prem GPU Kubernetes cluster and CI",
+     "url": "https://erikbahena.github.io/work/gpu-kubernetes-platform",
+     "author": {
+      "@id": "https://erikbahena.github.io/#person"
+     }
+    },
+    {
+     "@type": "TechArticle",
+     "@id": "https://erikbahena.github.io/work/ai-audio-description#article",
+     "headline": "AI audio description",
+     "url": "https://erikbahena.github.io/work/ai-audio-description",
+     "author": {
+      "@id": "https://erikbahena.github.io/#person"
+     }
+    },
+    {
+     "@type": "TechArticle",
+     "@id": "https://erikbahena.github.io/work/herd-management-app#article",
+     "headline": "Herd-management web app",
+     "url": "https://erikbahena.github.io/work/herd-management-app",
+     "author": {
+      "@id": "https://erikbahena.github.io/#person"
+     }
+    },
+    {
+     "@type": "TechArticle",
+     "@id": "https://erikbahena.github.io/work/rust-live-video-engine#article",
+     "headline": "Rust live-video engine",
+     "url": "https://erikbahena.github.io/work/rust-live-video-engine",
+     "author": {
+      "@id": "https://erikbahena.github.io/#person"
+     }
+    }
+   ],
+   "breadcrumb": {
+    "@id": "https://erikbahena.github.io/work#breadcrumb"
+   }
+  },
+  {
+   "@type": "BreadcrumbList",
+   "@id": "https://erikbahena.github.io/work#breadcrumb",
+   "itemListElement": [
+    {
+     "@type": "ListItem",
+     "position": 1,
+     "name": "Home",
+     "item": "https://erikbahena.github.io/"
+    },
+    {
+     "@type": "ListItem",
+     "position": 2,
+     "name": "Work",
+     "item": "https://erikbahena.github.io/work"
+    }
+   ]
+  }
+ ]
+}
+</script>
+</head>
+<body class="t-work-index">
+<a class="skip" href="#main">Skip to content</a>
+<header class="site-header"><a class="wordmark" href="/">Erik Bahena</a><nav aria-label="Main"><ul><li><a href="/about">About</a></li><li><a href="/work" aria-current="page">Work</a></li><li><a href="/contact">Contact</a></li></ul></nav></header>
+<main id="main" tabindex="-1">
+<header class="page-head"><h1>Work</h1><p class="lede">Systems Erik Bahena designed and built, what changed, and how it was measured. Each case study says whether the work is in production, open source, pre-launch or independent.</p></header><div class="prose"><h2>Case studies</h2>
+<ul class="work-list"><li><a href="/work/live-hls-transcoder">Live video transcoding service</a><p>Production service that turns live encoder feeds into multi-bitrate HLS. Owned for 3+ years, ~100 releases; stream startup cut from a ~22 s production median to ~8 s in production-configuration tests.</p></li><li><a href="/work/tomp4">toMp4.js</a><p>Open-source, zero-dependency JavaScript library (npm <code>@invintusmedia/tomp4</code>) that remuxes MPEG-TS, fMP4 and HLS to MP4 with frame-accurate clipping. 38 releases, 8,000+ npm downloads.</p></li><li><a href="/work/accessible-hls-player">Embeddable HLS video player</a><p>Co-led the ground-up rewrite of an embeddable HLS player (React, XState, hls.js, strict TypeScript, Shadow DOM, Vite), now in production; led its accessibility remediation toward WCAG 2.1 AA.</p></li><li><a href="/work/live-ai-captioning">Live AI captioning and speech recognition</a><p>Production live captions from CPU streaming speech recognition, written as HLS WebVTT aligned to the video, with caption-health alerting. Local-name recognition raised from 75% to 90% on a benchmark meeting.</p></li><li><a href="/work/gpu-kubernetes-platform">On-prem GPU Kubernetes cluster and CI</a><p>GitOps for an on-prem K3s cluster with 8× NVIDIA V100 (Argo CD, KEDA scale-to-zero, Kueue), an elastic GPU pool with about 2.5× the estimated capacity, and a CI gate cut from 31 minutes to under 30 seconds.</p></li><li><a href="/work/ai-audio-description">AI audio description</a><p>Pre-launch. AI audio-description engine for government meeting video (vision-language models, cross-model verification, neural text-to-speech) with measurement-gated publishing, plus an authoring app and player playback.</p></li><li><a href="/work/herd-management-app">Herd-management web app</a><p>Independent project. A bilingual herd-management web app in daily production use at a working dairy; a row-level-security rewrite cut a dashboard query from 10.5 ms to 4.5 ms.</p></li><li><a href="/work/rust-live-video-engine">Rust live-video engine</a><p>Pre-launch. A horizontally scalable live-video engine in Rust and GStreamer: RTMP/SRT ingest, GPU adaptive-bitrate HLS, WebRTC previews and a Kubernetes fleet with automatic failover.</p></li></ul>
+
+<h2>Independent projects</h2>
+<p>Smaller projects outside Invintus Media.</p>
+
+<h3>WAC Search</h3>
+<p>A public search tool for Washington child-care regulations, with a fine-tuned BERT-mini intent model that runs entirely in the browser (ONNX, Transformers.js) and asks for clarification instead of guessing. <a href="https://wac-search.vercel.app">Live site</a>, <a href="https://github.com/ErikBahena/WAC-Search">source on GitHub</a>.</p>
+
+<h3>GroceryNLP</h3>
+<p>A 0.6 MB on-device language model (PyTorch to INT8 ONNX) that turns spoken grocery requests into structured lists in the browser and on mobile, evaluated on held-out adversarial phrasing. <a href="https://erikbahena.github.io/GroceryNLP/">Live demo</a>, <a href="https://github.com/ErikBahena/GroceryNLP">source on GitHub</a>.</p>
+
+<h3>INT8 attention kernel for Apple MLX</h3>
+<p>A fused INT8 attention kernel written in Metal for Apple MLX, 2.5–5.8× faster than MLX's built-in attention on long sequences.</p>
+
+<h3>Video diffusion model ported to Apple MLX</h3>
+<p>A 19B-parameter video diffusion model ported from CUDA to Apple MLX, with output matching the original CUDA pipeline's output to within numerical noise.</p>
+
+<h3>MCP servers and tools for AI agents</h3>
+<ul>
+  <li><a href="https://github.com/ErikBahena/signalgrid-mcp">SignalGrid</a>: a remote MCP server (Streamable HTTP and a stdio bridge, 9 tools, TypeScript and Python SDKs) for DNS-based tech-stack detection and job data from seven public ATS APIs, listed in three MCP directories.</li>
+  <li>trestle: a zero-dependency Rust MCP server for coding agents (509 KB, ~3 ms startup) that flags optimization plateaus and rejects mock-only test gates.</li>
+  <li><a href="https://github.com/ErikBahena/reconstructions">reconstructions</a>: an open-source memory library for AI agents (salience, decay, consolidation) with an MCP server, a Claude Code hook and 461 tests.</li>
+  <li>A Playwright browser layer for LLM agents: semantic snapshots, stable element references, change tracking and an MCP server, with 135 tests.</li>
+  <li><a href="https://github.com/ErikBahena/transcript-ai">transcript-ai</a>: local-LLM topic segmentation for video transcripts (embedding DeepTiling and Ollama), with a <a href="https://medium.com/@erikjbahena/turn-video-transcripts-into-insightful-data-using-ai-ba058b51d0a7">published write-up</a>.</li>
+</ul>
+
+<h3>TrimBox</h3>
+<p>A browser-only print-preflight tool and Figma plugin (PNG pHYs/CRC32 rewriting, PDF TrimBox/BleedBox stamping), built and launched in two days with Polar.sh checkout and license keys. <a href="https://trimbox-print.vercel.app">Product page</a>.</p>
+</div>
+</main>
+<footer class="site-footer"><p class="identity">Erik Bahena, a Seattle software engineer since 2022, builds live video streaming, speech recognition and AI systems in Rust, TypeScript and Python.</p><div class="footer-meta"><ul class="me" aria-label="Profiles"><li><a rel="me" href="https://github.com/ErikBahena">GitHub</a></li><li><a rel="me" href="https://www.linkedin.com/in/erikbahena">LinkedIn</a></li><li><a rel="me" href="https://huggingface.co/ErikBahena">Hugging Face</a></li><li><a rel="me" href="https://www.npmjs.com/~erikbahena">npm</a></li><li><a rel="me" href="https://dev.to/erik_bahena_b5bca11016e1a">dev.to</a></li><li><a rel="me" href="https://medium.com/@erikjbahena">Medium</a></li><li><a rel="me" href="https://apify.com/erikjbahena">Apify</a></li></ul><p class="updated">Last updated: <time datetime="2026-12-18">2026-12-18</time></p></div></footer>
+</body>
+</html>

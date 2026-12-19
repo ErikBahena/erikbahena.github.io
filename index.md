@@ -19,7 +19,13 @@ Erik Bahena is a Seattle-area software engineer who builds live video streaming,
 
 ## What has Erik Bahena built?
 
-Erik is the author of [toMp4.js](https://github.com/TVWIT/toMp4.js), an open-source JavaScript library published on npm as [`@invintusmedia/tomp4`](https://www.npmjs.com/package/@invintusmedia/tomp4). It converts MPEG-TS, fMP4 and HLS streams to MP4 files, with clipping, in pure JavaScript with no dependencies. It is MIT-licensed.
+- [Live video transcoding service](https://erikbahena.github.io/work/live-hls-transcoder)Production service that turns live encoder feeds into multi-bitrate HLS. Owned for 3+ years, ~100 releases; stream startup cut from a ~22 s production median to ~8 s in production-configuration tests.
+- [toMp4.js](https://erikbahena.github.io/work/tomp4)Open-source, zero-dependency JavaScript library (npm `@invintusmedia/tomp4`) that remuxes MPEG-TS, fMP4 and HLS to MP4 with frame-accurate clipping. 38 releases, 8,000+ npm downloads.
+- [Embeddable HLS video player](https://erikbahena.github.io/work/accessible-hls-player)Co-led the ground-up rewrite of an embeddable HLS player (React, XState, hls.js, strict TypeScript, Shadow DOM, Vite), now in production; led its accessibility remediation toward WCAG 2.1 AA.
+- [Live AI captioning and speech recognition](https://erikbahena.github.io/work/live-ai-captioning)Production live captions from CPU streaming speech recognition, written as HLS WebVTT aligned to the video, with caption-health alerting. Local-name recognition raised from 75% to 90% on a benchmark meeting.
+- [On-prem GPU Kubernetes cluster and CI](https://erikbahena.github.io/work/gpu-kubernetes-platform)GitOps for an on-prem K3s cluster with 8× NVIDIA V100 (Argo CD, KEDA scale-to-zero, Kueue), an elastic GPU pool with about 2.5× the estimated capacity, and a CI gate cut from 31 minutes to under 30 seconds.
+
+[All work](https://erikbahena.github.io/work), including independent projects.
 
 ## How do I contact Erik Bahena?
 

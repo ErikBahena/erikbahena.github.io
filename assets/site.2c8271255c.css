@@ -257,6 +257,7 @@ code {
 }
 .work-list a { font-size: 1.25rem; font-weight: 700; }
 .work-list p { margin: 0.3rem 0 0; color: var(--muted); }
+.prose > .work-list { padding-left: 0; } /* beats .prose > ul indent on the Work index */
 
 .profiles { margin: 0; padding: 0; list-style: none; }
 .profiles li { padding-block: 0.3rem; }

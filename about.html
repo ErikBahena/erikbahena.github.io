@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>About Erik Bahena — Software Engineer in Seattle</title>
-<meta name="description" content="About Erik Bahena, a Seattle-area software engineer at Invintus Media who builds live video streaming, real-time speech recognition and AI systems.">
+<meta name="description" content="About Erik Bahena, a Seattle-area software engineer at Invintus Media since 2022 who builds live video streaming, speech recognition and AI systems.">
 <meta name="author" content="Erik Bahena">
 <meta http-equiv="Content-Security-Policy" content="default-src 'none'; style-src 'self'; img-src 'self'; font-src 'self'; manifest-src 'self'; base-uri 'none'; form-action 'none'; upgrade-insecure-requests">
 <meta name="referrer" content="strict-origin-when-cross-origin">
@@ -12,7 +12,7 @@
 <meta name="theme-color" content="#f1f1ef" media="(prefers-color-scheme: light)">
 <meta name="theme-color" content="#1b1a1a" media="(prefers-color-scheme: dark)">
 <link rel="preload" href="/assets/atkinson-hyperlegible-next.18b2a1a39a.woff2" as="font" type="font/woff2" crossorigin>
-<link rel="stylesheet" href="/assets/site.40ddeede93.css">
+<link rel="stylesheet" href="/assets/site.2c8271255c.css">
 <link rel="icon" href="/favicon.ico" sizes="16x16 32x32 48x48">
 <link rel="apple-touch-icon" href="/apple-touch-icon.png">
 <link rel="describedby" href="/llms.txt">
@@ -21,7 +21,7 @@
 <meta property="og:type" content="website">
 <meta property="og:url" content="https://erikbahena.github.io/about">
 <meta property="og:title" content="About Erik Bahena — Software Engineer in Seattle">
-<meta property="og:description" content="About Erik Bahena, a Seattle-area software engineer at Invintus Media who builds live video streaming, real-time speech recognition and AI systems.">
+<meta property="og:description" content="About Erik Bahena, a Seattle-area software engineer at Invintus Media since 2022 who builds live video streaming, speech recognition and AI systems.">
 <meta property="og:site_name" content="Erik Bahena">
 <meta property="og:locale" content="en_US">
 <meta property="og:image" content="https://erikbahena.github.io/og/erik-bahena.png">
@@ -114,6 +114,66 @@
      "@type": "Thing",
      "name": "Closed captioning",
      "sameAs": "https://www.wikidata.org/wiki/Q2367247"
+    },
+    {
+     "@type": "Thing",
+     "name": "HLS"
+    },
+    {
+     "@type": "Thing",
+     "name": "FFmpeg"
+    },
+    {
+     "@type": "Thing",
+     "name": "GStreamer"
+    },
+    {
+     "@type": "Thing",
+     "name": "WebRTC"
+    },
+    {
+     "@type": "Thing",
+     "name": "Transcoding"
+    },
+    {
+     "@type": "Thing",
+     "name": "Accessibility (WCAG)"
+    },
+    {
+     "@type": "Thing",
+     "name": "Kubernetes"
+    },
+    {
+     "@type": "Thing",
+     "name": "AWS"
+    },
+    {
+     "@type": "Thing",
+     "name": "React"
+    },
+    {
+     "@type": "Thing",
+     "name": "Node.js"
+    },
+    {
+     "@type": "Thing",
+     "name": "PostgreSQL"
+    },
+    {
+     "@type": "Thing",
+     "name": "LLMs"
+    },
+    {
+     "@type": "Thing",
+     "name": "AI agents"
+    },
+    {
+     "@type": "Thing",
+     "name": "Model Context Protocol (MCP)"
+    },
+    {
+     "@type": "Thing",
+     "name": "Model inference"
     }
    ],
    "sameAs": [
@@ -146,7 +206,7 @@
    "@id": "https://erikbahena.github.io/about#webpage",
    "url": "https://erikbahena.github.io/about",
    "name": "About Erik Bahena — Software Engineer in Seattle",
-   "description": "About Erik Bahena, a Seattle-area software engineer at Invintus Media who builds live video streaming, real-time speech recognition and AI systems.",
+   "description": "About Erik Bahena, a Seattle-area software engineer at Invintus Media since 2022 who builds live video streaming, speech recognition and AI systems.",
    "isPartOf": {
     "@id": "https://erikbahena.github.io/#website"
    },
@@ -184,7 +244,7 @@
 </head>
 <body class="t-about">
 <a class="skip" href="#main">Skip to content</a>
-<header class="site-header"><a class="wordmark" href="/">Erik Bahena</a><nav aria-label="Main"><ul><li><a href="/about" aria-current="page">About</a></li><li><a href="/contact">Contact</a></li></ul></nav></header>
+<header class="site-header"><a class="wordmark" href="/">Erik Bahena</a><nav aria-label="Main"><ul><li><a href="/about" aria-current="page">About</a></li><li><a href="/work">Work</a></li><li><a href="/contact">Contact</a></li></ul></nav></header>
 <main id="main" tabindex="-1">
 <header class="page-head"><h1>About Erik Bahena</h1><p class="lede">I'm Erik Bahena, a software engineer in the Seattle area who builds live video streaming, real-time speech recognition and AI systems. At Invintus Media, where I've worked since 2022, I own the live-transcoding service that turns encoder feeds into adaptive HLS, co-led the rewrite of our embeddable video player, and build the speech recognition and captioning that make public meetings accessible. I work in Rust, TypeScript and Python, and I build by directing AI coding agents: I design, specify, review and ship.</p></header>
 <div class="prose"><section class="qa">
@@ -195,23 +255,69 @@
 </section>
 
 <section class="qa">
+  <h2>How has Erik's work at Invintus Media grown?</h2>
+  <div>
+    <dl class="facts timeline">
+      <dt>2022</dt>
+      <dd>Joined in March and, working on the frontend, became the main contributor to the production operator console within months: Material UI v4 → v5 migration, keyword management rebuild, customer usage analytics and staff scheduling. On the embeddable HLS player, built viewer analytics, live/break state handling and adaptive quality selection.</dd>
+      <dt>2023</dt>
+      <dd>Started the company's AI captioning with a Whisper service captioning live HLS streams into WebVTT and SRT. Took ownership of the production <a href="/work/live-hls-transcoder">live-video transcoding service</a>, and has shipped ~100 releases of it since.</dd>
+      <dt>2024</dt>
+      <dd>Built a Redis/BullMQ GPU transcription queue with Amazon S3 and SQS integration.</dd>
+      <dt>2025</dt>
+      <dd>Began the ground-up rewrite of the <a href="/work/accessible-hls-player">embeddable HLS player</a>, co-led with a colleague. Created <a href="/work/tomp4">toMp4.js</a>. Built a macOS live-captioning app for NDI broadcast workflows.</dd>
+      <dt>2026</dt>
+      <dd>The rewritten player went into production, and he led its accessibility remediation toward WCAG 2.1 AA. Shipped <a href="/work/live-ai-captioning">live AI captioning</a>, a major transcoder upgrade and translated closed captions. Built GitOps for the company's <a href="/work/gpu-kubernetes-platform">on-prem GPU cluster</a>, an <a href="/work/ai-audio-description">AI audio-description engine</a> (pre-launch) and a <a href="/work/rust-live-video-engine">Rust live-video engine</a> (pre-launch). Started building by directing AI coding agents.</dd>
+    </dl>
+  </div>
+</section>
+
+<section class="qa">
+  <h2>How does Erik Bahena work?</h2>
+  <div>
+    <p>He builds by directing AI coding agents (Claude Code, T3 Code): he designs, specifies, reviews and ships, and the proof is merged pull requests, releases and outcomes.</p>
+    <ul>
+      <li>He leads AI-agent-driven development (Claude Code): parallel agent teams with frozen evaluation gates, blind model judges and independent verifiers across large Rust and TypeScript codebases.</li>
+      <li>He designed a multi-agent software delivery process (builders, blind cross-model verifiers, design reviewers) with a deterministic merge gate and mutation testing.</li>
+      <li>He authored an engineering playbook for AI-assisted software delivery (planning gates, cumulative validation, coding standards, API design, ADRs and release checklists).</li>
+      <li>He built a full-stack Rust team switchboard (axum, Dioxus/WebAssembly, PostgreSQL) that tracks live what engineers and their AI coding agents are working on and routes blockers to owners through GitHub and Slack.</li>
+    </ul>
+  </div>
+</section>
+
+<section class="qa">
+  <h2>What technologies does Erik Bahena use?</h2>
+  <div>
+    <dl class="facts">
+      <dt>Languages</dt><dd>Rust, TypeScript, Python, JavaScript, SQL, WebAssembly</dd>
+      <dt>Video and streaming</dt><dd>HLS, FFmpeg, GStreamer, H.264, HEVC, AV1, adaptive bitrate (ABR), CMAF, MPEG-TS, RTMP, SRT, WebRTC, NVIDIA NVENC, VMAF, hls.js, closed captioning</dd>
+      <dt>AI and speech</dt><dd>Speech recognition (ASR), Whisper, LLMs, AI agents, Model Context Protocol (MCP), model inference, ONNX Runtime, PyTorch, CUDA, Core ML, Metal, quantization, fine-tuning, text-to-speech (TTS), machine translation, llama.cpp, computer vision, evals</dd>
+      <dt>Backend and data</dt><dd>Node.js, PostgreSQL, Redis, NATS, WebSockets, OAuth 2.0, API design, Supabase, distributed systems</dd>
+      <dt>Cloud and infrastructure</dt><dd>AWS (EC2, S3, SQS, Auto Scaling), Kubernetes, Argo CD, Docker, CI/CD, Linux</dd>
+      <dt>Frontend</dt><dd>React, Next.js, TanStack, XState, Vite, Tailwind CSS, accessibility (WCAG)</dd>
+      <dt>Testing</dt><dd>Vitest, Playwright</dd>
+    </dl>
+  </div>
+</section>
+
+<section class="qa">
   <h2>What has Erik Bahena released as open source?</h2>
   <div>
-    <p><a href="https://github.com/TVWIT/toMp4.js">toMp4.js</a>, published on npm as <a href="https://www.npmjs.com/package/@invintusmedia/tomp4"><code>@invintusmedia/tomp4</code></a>: a JavaScript library with no dependencies that converts MPEG-TS, fMP4 and HLS streams to MP4 files, with clipping. It is MIT-licensed.</p>
+    <p><a href="/work/tomp4">toMp4.js</a>, published on npm as <a href="https://www.npmjs.com/package/@invintusmedia/tomp4"><code>@invintusmedia/tomp4</code></a>: a zero-dependency JavaScript library that remuxes MPEG-TS, fMP4 and HLS to MP4 with frame-accurate clipping. Independent open-source projects are listed on the <a href="/work">Work</a> page.</p>
   </div>
 </section>
 
 <section class="qa">
   <h2>Where did Erik Bahena study?</h2>
   <div>
-    <p>At Bloom Institute of Technology (formerly Lambda School), in its full-time Full Stack Web Development program, from August 2021 to March 2022. He finished with a certificate.</p>
+    <p>At Bloom Institute of Technology (formerly Lambda School), in its full-time Full Stack Web Development program, from August 2021 to March 2022. He finished with a certificate. In early 2022 he also contributed backend features to Underdog Devs, a nonprofit mentorship platform (Node/Express, PostgreSQL, Okta), including the admin approval flow that provisions Okta accounts.</p>
   </div>
 </section>
 
 <section class="qa">
   <h2>What languages does Erik Bahena speak?</h2>
   <div>
-    <p>English and Spanish.</p>
+    <p>English (native) and Spanish (full professional proficiency).</p>
   </div>
 </section>
 </div>

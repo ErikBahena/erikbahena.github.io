@@ -12,7 +12,7 @@
 <meta name="theme-color" content="#f1f1ef" media="(prefers-color-scheme: light)">
 <meta name="theme-color" content="#1b1a1a" media="(prefers-color-scheme: dark)">
 <link rel="preload" href="/assets/atkinson-hyperlegible-next.18b2a1a39a.woff2" as="font" type="font/woff2" crossorigin>
-<link rel="stylesheet" href="/assets/site.40ddeede93.css">
+<link rel="stylesheet" href="/assets/site.2c8271255c.css">
 <link rel="icon" href="/favicon.ico" sizes="16x16 32x32 48x48">
 <link rel="apple-touch-icon" href="/apple-touch-icon.png">
 <link rel="describedby" href="/llms.txt">
@@ -116,6 +116,66 @@
      "@type": "Thing",
      "name": "Closed captioning",
      "sameAs": "https://www.wikidata.org/wiki/Q2367247"
+    },
+    {
+     "@type": "Thing",
+     "name": "HLS"
+    },
+    {
+     "@type": "Thing",
+     "name": "FFmpeg"
+    },
+    {
+     "@type": "Thing",
+     "name": "GStreamer"
+    },
+    {
+     "@type": "Thing",
+     "name": "WebRTC"
+    },
+    {
+     "@type": "Thing",
+     "name": "Transcoding"
+    },
+    {
+     "@type": "Thing",
+     "name": "Accessibility (WCAG)"
+    },
+    {
+     "@type": "Thing",
+     "name": "Kubernetes"
+    },
+    {
+     "@type": "Thing",
+     "name": "AWS"
+    },
+    {
+     "@type": "Thing",
+     "name": "React"
+    },
+    {
+     "@type": "Thing",
+     "name": "Node.js"
+    },
+    {
+     "@type": "Thing",
+     "name": "PostgreSQL"
+    },
+    {
+     "@type": "Thing",
+     "name": "LLMs"
+    },
+    {
+     "@type": "Thing",
+     "name": "AI agents"
+    },
+    {
+     "@type": "Thing",
+     "name": "Model Context Protocol (MCP)"
+    },
+    {
+     "@type": "Thing",
+     "name": "Model inference"
     }
    ],
    "sameAs": [
@@ -181,7 +241,7 @@
 </head>
 <body class="t-home">
 <a class="skip" href="#main">Skip to content</a>
-<header class="site-header"><a class="wordmark" href="/" aria-current="page">Erik Bahena</a><nav aria-label="Main"><ul><li><a href="/about">About</a></li><li><a href="/contact">Contact</a></li></ul></nav></header>
+<header class="site-header"><a class="wordmark" href="/" aria-current="page">Erik Bahena</a><nav aria-label="Main"><ul><li><a href="/about">About</a></li><li><a href="/work">Work</a></li><li><a href="/contact">Contact</a></li></ul></nav></header>
 <main id="main" tabindex="-1">
 <div class="hero"><div class="frame"><picture><source type="image/webp" srcset="/assets/erik-bahena-480.b11a321b85.webp 480w, /assets/erik-bahena-960.10dd0ccca7.webp 960w" sizes="(min-width: 60em) 30rem, calc(100vw - 2rem)"><img src="/assets/erik-bahena-960.6c5ba16902.jpg" srcset="/assets/erik-bahena-480.496e10d1e1.jpg 480w, /assets/erik-bahena-960.6c5ba16902.jpg 960w" sizes="(min-width: 60em) 30rem, calc(100vw - 2rem)" width="960" height="960" alt="Portrait of Erik Bahena" fetchpriority="high"></picture><div class="super"><h1>Erik Bahena</h1><p>Full Stack Software Engineer, Invintus&nbsp;Media</p></div></div><p class="lede">Erik Bahena is a Seattle-area software engineer who builds live video streaming, real-time speech recognition and AI systems. At Invintus Media since 2022, he owns the production live-transcoding service, co-led the rewrite of the company&#x27;s embeddable video player, and ships AI captioning and caption translation. He works in Rust, TypeScript and Python.</p></div>
 <section class="qa">
@@ -194,8 +254,8 @@
 <section class="qa">
   <h2>What has Erik Bahena built?</h2>
   <div>
-    
-    <p>Erik is the author of <a href="https://github.com/TVWIT/toMp4.js">toMp4.js</a>, an open-source JavaScript library published on npm as <a href="https://www.npmjs.com/package/@invintusmedia/tomp4"><code>@invintusmedia/tomp4</code></a>. It converts MPEG-TS, fMP4 and HLS streams to MP4 files, with clipping, in pure JavaScript with no dependencies. It is MIT-licensed.</p>
+    <ul class="work-list"><li><a href="/work/live-hls-transcoder">Live video transcoding service</a><p>Production service that turns live encoder feeds into multi-bitrate HLS. Owned for 3+ years, ~100 releases; stream startup cut from a ~22 s production median to ~8 s in production-configuration tests.</p></li><li><a href="/work/tomp4">toMp4.js</a><p>Open-source, zero-dependency JavaScript library (npm <code>@invintusmedia/tomp4</code>) that remuxes MPEG-TS, fMP4 and HLS to MP4 with frame-accurate clipping. 38 releases, 8,000+ npm downloads.</p></li><li><a href="/work/accessible-hls-player">Embeddable HLS video player</a><p>Co-led the ground-up rewrite of an embeddable HLS player (React, XState, hls.js, strict TypeScript, Shadow DOM, Vite), now in production; led its accessibility remediation toward WCAG 2.1 AA.</p></li><li><a href="/work/live-ai-captioning">Live AI captioning and speech recognition</a><p>Production live captions from CPU streaming speech recognition, written as HLS WebVTT aligned to the video, with caption-health alerting. Local-name recognition raised from 75% to 90% on a benchmark meeting.</p></li><li><a href="/work/gpu-kubernetes-platform">On-prem GPU Kubernetes cluster and CI</a><p>GitOps for an on-prem K3s cluster with 8× NVIDIA V100 (Argo CD, KEDA scale-to-zero, Kueue), an elastic GPU pool with about 2.5× the estimated capacity, and a CI gate cut from 31 minutes to under 30 seconds.</p></li></ul>
+    <p><a href="/work">All work</a>, including independent projects.</p>
   </div>
 </section>
 
