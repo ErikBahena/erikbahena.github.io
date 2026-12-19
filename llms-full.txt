@@ -136,7 +136,7 @@ Video streaming platform for government and public-sector organizations.
 - Led accessibility remediation of a production video player toward WCAG 2.1 AA and built audio-description playback for blind and low-vision viewers.
 - Shipped live AI captioning for a government video streaming platform: CPU streaming speech recognition writing HLS WebVTT tracks aligned to the video, with caption-health alerting.
 - Started AI captioning in 2023: a Python Whisper service captioning live HLS streams into WebVTT/SRT, then a Redis/BullMQ GPU transcription queue with S3/SQS integration.
-- Created and maintain toMp4.js, an open-source, zero-dependency JavaScript library for MPEG-TS/fMP4/HLS-to-MP4 remuxing with frame-accurate clipping (38 releases): github.com/TVWIT/toMp4.js
+- Created and maintain toMp4.js, an open-source, zero-dependency JavaScript library for MPEG-TS/fMP4/HLS-to-MP4 remuxing with frame-accurate clipping (38 releases).
 - Built and operate GitOps for an on-prem Kubernetes (K3s) GPU cluster (8x NVIDIA V100) with Argo CD, Traefik, cert-manager, KEDA scale-to-zero and Kueue, plus automated backups and a DR runbook.
 - Lead AI-agent-driven development (Claude Code): parallel agent teams with frozen evaluation gates, blind model judges and independent verifiers across large Rust and TypeScript codebases.
 - **Pre-launch:** Led the ground-up rewrite of a broadcast operations console in React 19, TypeScript and TanStack Start (ports and adapters, ~6,300 automated tests).
