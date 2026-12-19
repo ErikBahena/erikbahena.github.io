@@ -264,27 +264,9 @@
     },
     {
      "@type": "TechArticle",
-     "@id": "https://erikbahena.github.io/work/ai-audio-description#article",
-     "headline": "AI audio description",
-     "url": "https://erikbahena.github.io/work/ai-audio-description",
-     "author": {
-      "@id": "https://erikbahena.github.io/#person"
-     }
-    },
-    {
-     "@type": "TechArticle",
      "@id": "https://erikbahena.github.io/work/herd-management-app#article",
      "headline": "Herd-management web app",
      "url": "https://erikbahena.github.io/work/herd-management-app",
-     "author": {
-      "@id": "https://erikbahena.github.io/#person"
-     }
-    },
-    {
-     "@type": "TechArticle",
-     "@id": "https://erikbahena.github.io/work/rust-live-video-engine#article",
-     "headline": "Rust live-video engine",
-     "url": "https://erikbahena.github.io/work/rust-live-video-engine",
      "author": {
       "@id": "https://erikbahena.github.io/#person"
      }
@@ -321,7 +303,7 @@
 <header class="site-header"><a class="wordmark" href="/">Erik Bahena</a><nav aria-label="Main"><ul><li><a href="/about">About</a></li><li><a href="/work" aria-current="page">Work</a></li><li><a href="/resume">Résumé</a></li><li><a href="/contact">Contact</a></li></ul></nav></header>
 <main id="main" tabindex="-1">
 <header class="page-head"><h1>Work</h1><p class="lede">Systems Erik Bahena designed and built, what changed, and how it was measured. Each case study says whether the work is in production, open source, pre-launch or independent.</p></header><div class="prose"><h2>Case studies</h2>
-<ul class="work-list"><li><a href="/work/live-hls-transcoder">Live video transcoding service</a><p>Production service that turns live encoder feeds into multi-bitrate HLS. Owned for 3+ years, ~100 releases; stream startup cut from a ~22 s production median to ~8 s in production-configuration tests.</p></li><li><a href="/work/tomp4">toMp4.js</a><p>Open-source, zero-dependency JavaScript library (npm <code>@invintusmedia/tomp4</code>) that remuxes MPEG-TS, fMP4 and HLS to MP4 with frame-accurate clipping. 38 releases, 8,000+ npm downloads.</p></li><li><a href="/work/accessible-hls-player">Embeddable HLS video player</a><p>Co-led the ground-up rewrite of an embeddable HLS player (React, XState, hls.js, strict TypeScript, Shadow DOM, Vite), now in production; led its accessibility remediation toward WCAG 2.1 AA.</p></li><li><a href="/work/live-ai-captioning">Live AI captioning and speech recognition</a><p>Production live captions from CPU streaming speech recognition, written as HLS WebVTT aligned to the video, with caption-health alerting. Local-name recognition raised from 75% to 90% on a benchmark meeting.</p></li><li><a href="/work/gpu-kubernetes-platform">On-prem GPU Kubernetes cluster and CI</a><p>GitOps for an on-prem K3s cluster with 8× NVIDIA V100 (Argo CD, KEDA scale-to-zero, Kueue), an elastic GPU pool with about 2.5× the estimated capacity, and a CI gate cut from 31 minutes to under 30 seconds.</p></li><li><a href="/work/ai-audio-description">AI audio description</a><p>Pre-launch. AI audio-description engine for government meeting video (vision-language models, cross-model verification, neural text-to-speech) with measurement-gated publishing, plus an authoring app and player playback.</p></li><li><a href="/work/herd-management-app">Herd-management web app</a><p>Independent project. A bilingual herd-management web app in daily production use at a working dairy; a row-level-security rewrite cut a dashboard query from 10.5 ms to 4.5 ms.</p></li><li><a href="/work/rust-live-video-engine">Rust live-video engine</a><p>Pre-launch. A horizontally scalable live-video engine in Rust and GStreamer: RTMP/SRT ingest, GPU adaptive-bitrate HLS, WebRTC previews and a Kubernetes fleet with automatic failover.</p></li></ul>
+<ul class="work-list"><li><a href="/work/live-hls-transcoder">Live video transcoding service</a><p>Production service that turns live encoder feeds into multi-bitrate HLS. Owned for 3+ years, ~100 releases; stream startup cut from a ~22 s production median to ~8 s in production-configuration tests.</p></li><li><a href="/work/tomp4">toMp4.js</a><p>Open-source, zero-dependency JavaScript library (npm <code>@invintusmedia/tomp4</code>) that remuxes MPEG-TS, fMP4 and HLS to MP4 with frame-accurate clipping. 38 releases, 8,000+ npm downloads.</p></li><li><a href="/work/accessible-hls-player">Embeddable HLS video player</a><p>Co-led the ground-up rewrite of an embeddable HLS player (React, XState, hls.js, strict TypeScript, Shadow DOM, Vite), now in production; led its accessibility remediation toward WCAG 2.1 AA.</p></li><li><a href="/work/live-ai-captioning">Live AI captioning and speech recognition</a><p>Production live captions from CPU streaming speech recognition, written as HLS WebVTT aligned to the video, with caption-health alerting. Local-name recognition raised from 75% to 90% on a benchmark meeting.</p></li><li><a href="/work/gpu-kubernetes-platform">On-prem GPU Kubernetes cluster and CI</a><p>GitOps for an on-prem K3s cluster with 8× NVIDIA V100 (Argo CD, KEDA scale-to-zero, Kueue), an elastic GPU pool with about 2.5× the estimated capacity, and a CI gate cut from 31 minutes to under 30 seconds.</p></li><li><a href="/work/herd-management-app">Herd-management web app</a><p>Independent project. A bilingual herd-management web app in daily production use at a working dairy; a row-level-security rewrite cut a dashboard query from 10.5 ms to 4.5 ms.</p></li></ul>
 
 <h2>Independent projects</h2>
 <p>Smaller projects outside Invintus Media.</p>

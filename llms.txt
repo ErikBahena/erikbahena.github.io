@@ -36,9 +36,7 @@ Case studies of systems Erik designed and built.
 - [Embeddable HLS video player](https://erikbahena.github.io/work/accessible-hls-player.md): Seattle engineer Erik Bahena co-led the rewrite of an embeddable HLS video player now in production and led its remediation toward WCAG 2.1 AA.
 - [Live AI captioning and speech recognition](https://erikbahena.github.io/work/live-ai-captioning.md): Erik Bahena, Seattle software engineer, ships live AI captions for government video and raised local-name recognition from 75% to 90% on a benchmark.
 - [On-prem GPU Kubernetes cluster and CI](https://erikbahena.github.io/work/gpu-kubernetes-platform.md): Erik Bahena, Seattle software engineer, built GitOps for an on-prem K3s cluster with 8 NVIDIA V100s and cut a CI policy gate from 31 minutes to under 30 s.
-- [AI audio description](https://erikbahena.github.io/work/ai-audio-description.md): Seattle engineer Erik Bahena built a pre-launch AI audio-description engine for government video; in research it more than doubled event coverage.
 - [Herd-management web app](https://erikbahena.github.io/work/herd-management-app.md): Seattle engineer Erik Bahena built a bilingual herd-management app in daily use at a dairy; a permissions rewrite cut a query from 10.5 to 4.5 ms.
-- [Rust live-video engine](https://erikbahena.github.io/work/rust-live-video-engine.md): Erik Bahena, Seattle software engineer, designed and built a horizontally scalable live-video engine in Rust and GStreamer, now in pre-launch testing.
 
 ## Elsewhere
 

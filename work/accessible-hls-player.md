@@ -46,7 +46,7 @@ This page says "remediation toward WCAG 2.1 AA" because that is what was done; n
 ## Related work
 
 - [toMp4.js](https://erikbahena.github.io/work/tomp4)
-- [AI audio description](https://erikbahena.github.io/work/ai-audio-description)
+- [Live AI captioning and speech recognition](https://erikbahena.github.io/work/live-ai-captioning)
 
 Canonical URL: https://erikbahena.github.io/work/accessible-hls-player
 Last updated: 2026-12-18

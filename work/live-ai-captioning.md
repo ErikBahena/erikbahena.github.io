@@ -4,7 +4,7 @@ Erik Bahena started AI captioning at Invintus Media in 2023 and shipped live AI 
 
 - Role: Started the company's AI captioning in 2023; built and shipped the production work below
 - Dates: March 2023 to present
-- Stack: Python, Whisper, streaming speech recognition (ASR), HLS WebVTT, Redis, BullMQ, Amazon S3 and SQS; research: PyTorch, ONNX Runtime, CUDA, Core ML, Rust
+- Stack: Python, Whisper, streaming speech recognition (ASR), HLS WebVTT, Redis, BullMQ, Amazon S3 and SQS; research: PyTorch, ONNX Runtime, CUDA
 - Status: Production (live captions, name correction, translated captions). Research items are labeled pre-release.
 - Proof: Private employer code
 
@@ -20,7 +20,7 @@ Public meetings need captions so deaf and hard-of-hearing viewers can follow the
 - **Live AI captions:** he shipped live AI captioning for the platform: CPU streaming speech recognition writing HLS WebVTT tracks aligned to the video, with caption-health alerting. The [live transcoding service](https://erikbahena.github.io/work/live-hls-transcoder) carries these captions.
 - **Names and agenda terms:** he raised recognition of local names and agenda terms from 75% to 90% on a benchmark meeting with engine-specific biasing and phonetic respelling, and shipped production name correction with zero false changes across 1.6M words of test transcripts.
 - **Translated captions:** he led the production launch of translated closed captions in the company's broadcast operations console, Control Center, including per-player caption-language settings and a redesigned media-asset manager.
-- **NDI broadcast workflows:** he built a macOS live-captioning app for NDI broadcast workflows with on-device speech recognition, later rebuilt natively in Rust (the Rust version is not yet released).
+- **NDI broadcast workflows:** he built a macOS live-captioning app for NDI broadcast workflows with on-device speech recognition.
 
 [Diagram: Diagram of the live AI captioning path]
 
@@ -35,7 +35,6 @@ The live captioning path. The captions travel in the HLS stream next to the vide
 ### Research (pre-release)
 
 - **Fine-tuning, not yet released:** he fine-tuned a streaming speech-recognition model on 260+ hours of domain audio, cutting held-out word error rate 35% while keeping it real-time on Apple's Neural Engine.
-- **On-device model, not yet released:** he ported a 0.6B-parameter streaming speech model to Apple's Neural Engine (Core ML and Rust) for real-time on-device captions, word-for-word identical to the reference model.
 - **GPU serving, load test:** he built a batched GPU speech-recognition server (ONNX Runtime, CUDA Graphs) that handled 128 concurrent real-time caption streams on a single NVIDIA T4 in a synthetic load test.
 
 ## Results
@@ -57,12 +56,12 @@ A wrong "correction" is worse than a missed one, because it puts a confident err
 
 ### Labels on every number
 
-Load tests, single-meeting benchmarks and unreleased models are labeled as such here. The 128-stream figure is a synthetic load test, the 75% to 90% figure comes from one benchmark meeting, and the fine-tuned and on-device models are not yet released.
+Load tests, single-meeting benchmarks and unreleased models are labeled as such here. The 128-stream figure is a synthetic load test, the 75% to 90% figure comes from one benchmark meeting, and the fine-tuned model is not yet released.
 
 ## Related work
 
 - [Live video transcoding service](https://erikbahena.github.io/work/live-hls-transcoder)
-- [AI audio description](https://erikbahena.github.io/work/ai-audio-description)
+- [Embeddable HLS video player](https://erikbahena.github.io/work/accessible-hls-player)
 
 Canonical URL: https://erikbahena.github.io/work/live-ai-captioning
 Last updated: 2026-12-18

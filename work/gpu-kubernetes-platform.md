@@ -49,8 +49,8 @@ The media engine's end-to-end gates run inside the release image itself, so they
 
 ## Related work
 
-- [AI audio description](https://erikbahena.github.io/work/ai-audio-description)
-- [Rust live-video engine](https://erikbahena.github.io/work/rust-live-video-engine)
+- [Live AI captioning and speech recognition](https://erikbahena.github.io/work/live-ai-captioning)
+- [Live video transcoding service](https://erikbahena.github.io/work/live-hls-transcoder)
 
 Canonical URL: https://erikbahena.github.io/work/gpu-kubernetes-platform
 Last updated: 2026-12-18

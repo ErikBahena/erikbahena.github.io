@@ -9,9 +9,7 @@ Systems Erik Bahena designed and built, what changed, and how it was measured. E
 - [Embeddable HLS video player](https://erikbahena.github.io/work/accessible-hls-player)Co-led the ground-up rewrite of an embeddable HLS player (React, XState, hls.js, strict TypeScript, Shadow DOM, Vite), now in production; led its accessibility remediation toward WCAG 2.1 AA.
 - [Live AI captioning and speech recognition](https://erikbahena.github.io/work/live-ai-captioning)Production live captions from CPU streaming speech recognition, written as HLS WebVTT aligned to the video, with caption-health alerting. Local-name recognition raised from 75% to 90% on a benchmark meeting.
 - [On-prem GPU Kubernetes cluster and CI](https://erikbahena.github.io/work/gpu-kubernetes-platform)GitOps for an on-prem K3s cluster with 8× NVIDIA V100 (Argo CD, KEDA scale-to-zero, Kueue), an elastic GPU pool with about 2.5× the estimated capacity, and a CI gate cut from 31 minutes to under 30 seconds.
-- [AI audio description](https://erikbahena.github.io/work/ai-audio-description)Pre-launch. AI audio-description engine for government meeting video (vision-language models, cross-model verification, neural text-to-speech) with measurement-gated publishing, plus an authoring app and player playback.
 - [Herd-management web app](https://erikbahena.github.io/work/herd-management-app)Independent project. A bilingual herd-management web app in daily production use at a working dairy; a row-level-security rewrite cut a dashboard query from 10.5 ms to 4.5 ms.
-- [Rust live-video engine](https://erikbahena.github.io/work/rust-live-video-engine)Pre-launch. A horizontally scalable live-video engine in Rust and GStreamer: RTMP/SRT ingest, GPU adaptive-bitrate HLS, WebRTC previews and a Kubernetes fleet with automatic failover.
 
 ## Independent projects
 

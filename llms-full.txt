@@ -58,7 +58,7 @@ At [Invintus Media](https://www.invintus.com/), a video streaming platform for g
 - 2023: Started the company's AI captioning with a Whisper service captioning live HLS streams into WebVTT and SRT. Took ownership of the production [live-video transcoding service](https://erikbahena.github.io/work/live-hls-transcoder), and has shipped ~100 releases of it since.
 - 2024: Built a Redis/BullMQ GPU transcription queue with Amazon S3 and SQS integration.
 - 2025: Began the ground-up rewrite of the [embeddable HLS player](https://erikbahena.github.io/work/accessible-hls-player), co-led with a colleague. Created [toMp4.js](https://erikbahena.github.io/work/tomp4). Built a macOS live-captioning app for NDI broadcast workflows.
-- 2026: The rewritten player went into production, and he led its accessibility remediation toward WCAG 2.1 AA. Shipped [live AI captioning](https://erikbahena.github.io/work/live-ai-captioning), a major transcoder upgrade and translated closed captions. Built GitOps for the company's [on-prem GPU cluster](https://erikbahena.github.io/work/gpu-kubernetes-platform), an [AI audio-description engine](https://erikbahena.github.io/work/ai-audio-description) (pre-launch) and a [Rust live-video engine](https://erikbahena.github.io/work/rust-live-video-engine) (pre-launch). Started building by directing AI coding agents.
+- 2026: The rewritten player went into production, and he led its accessibility remediation toward WCAG 2.1 AA. Shipped [live AI captioning](https://erikbahena.github.io/work/live-ai-captioning), a major transcoder upgrade and translated closed captions. Built GitOps for the company's [on-prem GPU cluster](https://erikbahena.github.io/work/gpu-kubernetes-platform) and a Rust live-video engine that is in pre-launch testing. Started building by directing AI coding agents.
 
 ### How does Erik Bahena work?
 
@@ -210,9 +210,7 @@ Systems Erik Bahena designed and built, what changed, and how it was measured. E
 - [Embeddable HLS video player](https://erikbahena.github.io/work/accessible-hls-player)Co-led the ground-up rewrite of an embeddable HLS player (React, XState, hls.js, strict TypeScript, Shadow DOM, Vite), now in production; led its accessibility remediation toward WCAG 2.1 AA.
 - [Live AI captioning and speech recognition](https://erikbahena.github.io/work/live-ai-captioning)Production live captions from CPU streaming speech recognition, written as HLS WebVTT aligned to the video, with caption-health alerting. Local-name recognition raised from 75% to 90% on a benchmark meeting.
 - [On-prem GPU Kubernetes cluster and CI](https://erikbahena.github.io/work/gpu-kubernetes-platform)GitOps for an on-prem K3s cluster with 8× NVIDIA V100 (Argo CD, KEDA scale-to-zero, Kueue), an elastic GPU pool with about 2.5× the estimated capacity, and a CI gate cut from 31 minutes to under 30 seconds.
-- [AI audio description](https://erikbahena.github.io/work/ai-audio-description)Pre-launch. AI audio-description engine for government meeting video (vision-language models, cross-model verification, neural text-to-speech) with measurement-gated publishing, plus an authoring app and player playback.
 - [Herd-management web app](https://erikbahena.github.io/work/herd-management-app)Independent project. A bilingual herd-management web app in daily production use at a working dairy; a row-level-security rewrite cut a dashboard query from 10.5 ms to 4.5 ms.
-- [Rust live-video engine](https://erikbahena.github.io/work/rust-live-video-engine)Pre-launch. A horizontally scalable live-video engine in Rust and GStreamer: RTMP/SRT ingest, GPU adaptive-bitrate HLS, WebRTC previews and a Kubernetes fleet with automatic failover.
 
 ### Independent projects
 
@@ -407,7 +405,7 @@ This page says "remediation toward WCAG 2.1 AA" because that is what was done; n
 ### Related work
 
 - [toMp4.js](https://erikbahena.github.io/work/tomp4)
-- [AI audio description](https://erikbahena.github.io/work/ai-audio-description)
+- [Live AI captioning and speech recognition](https://erikbahena.github.io/work/live-ai-captioning)
 
 Canonical URL: https://erikbahena.github.io/work/accessible-hls-player
 Last updated: 2026-12-18
@@ -420,7 +418,7 @@ Erik Bahena started AI captioning at Invintus Media in 2023 and shipped live AI 
 
 - Role: Started the company's AI captioning in 2023; built and shipped the production work below
 - Dates: March 2023 to present
-- Stack: Python, Whisper, streaming speech recognition (ASR), HLS WebVTT, Redis, BullMQ, Amazon S3 and SQS; research: PyTorch, ONNX Runtime, CUDA, Core ML, Rust
+- Stack: Python, Whisper, streaming speech recognition (ASR), HLS WebVTT, Redis, BullMQ, Amazon S3 and SQS; research: PyTorch, ONNX Runtime, CUDA
 - Status: Production (live captions, name correction, translated captions). Research items are labeled pre-release.
 - Proof: Private employer code
 
@@ -436,7 +434,7 @@ Public meetings need captions so deaf and hard-of-hearing viewers can follow the
 - **Live AI captions:** he shipped live AI captioning for the platform: CPU streaming speech recognition writing HLS WebVTT tracks aligned to the video, with caption-health alerting. The [live transcoding service](https://erikbahena.github.io/work/live-hls-transcoder) carries these captions.
 - **Names and agenda terms:** he raised recognition of local names and agenda terms from 75% to 90% on a benchmark meeting with engine-specific biasing and phonetic respelling, and shipped production name correction with zero false changes across 1.6M words of test transcripts.
 - **Translated captions:** he led the production launch of translated closed captions in the company's broadcast operations console, Control Center, including per-player caption-language settings and a redesigned media-asset manager.
-- **NDI broadcast workflows:** he built a macOS live-captioning app for NDI broadcast workflows with on-device speech recognition, later rebuilt natively in Rust (the Rust version is not yet released).
+- **NDI broadcast workflows:** he built a macOS live-captioning app for NDI broadcast workflows with on-device speech recognition.
 
 [Diagram: Diagram of the live AI captioning path]
 
@@ -451,7 +449,6 @@ The live captioning path. The captions travel in the HLS stream next to the vide
 #### Research (pre-release)
 
 - **Fine-tuning, not yet released:** he fine-tuned a streaming speech-recognition model on 260+ hours of domain audio, cutting held-out word error rate 35% while keeping it real-time on Apple's Neural Engine.
-- **On-device model, not yet released:** he ported a 0.6B-parameter streaming speech model to Apple's Neural Engine (Core ML and Rust) for real-time on-device captions, word-for-word identical to the reference model.
 - **GPU serving, load test:** he built a batched GPU speech-recognition server (ONNX Runtime, CUDA Graphs) that handled 128 concurrent real-time caption streams on a single NVIDIA T4 in a synthetic load test.
 
 ### Results
@@ -473,12 +470,12 @@ A wrong "correction" is worse than a missed one, because it puts a confident err
 
 #### Labels on every number
 
-Load tests, single-meeting benchmarks and unreleased models are labeled as such here. The 128-stream figure is a synthetic load test, the 75% to 90% figure comes from one benchmark meeting, and the fine-tuned and on-device models are not yet released.
+Load tests, single-meeting benchmarks and unreleased models are labeled as such here. The 128-stream figure is a synthetic load test, the 75% to 90% figure comes from one benchmark meeting, and the fine-tuned model is not yet released.
 
 ### Related work
 
 - [Live video transcoding service](https://erikbahena.github.io/work/live-hls-transcoder)
-- [AI audio description](https://erikbahena.github.io/work/ai-audio-description)
+- [Embeddable HLS video player](https://erikbahena.github.io/work/accessible-hls-player)
 
 Canonical URL: https://erikbahena.github.io/work/live-ai-captioning
 Last updated: 2026-12-18
@@ -536,62 +533,10 @@ The media engine's end-to-end gates run inside the release image itself, so they
 
 ### Related work
 
-- [AI audio description](https://erikbahena.github.io/work/ai-audio-description)
-- [Rust live-video engine](https://erikbahena.github.io/work/rust-live-video-engine)
+- [Live AI captioning and speech recognition](https://erikbahena.github.io/work/live-ai-captioning)
+- [Live video transcoding service](https://erikbahena.github.io/work/live-hls-transcoder)
 
 Canonical URL: https://erikbahena.github.io/work/gpu-kubernetes-platform
-Last updated: 2026-12-18
-
----
-
-## AI audio description
-
-Erik Bahena built an AI audio-description engine for government meeting video, an authoring app for describers and playback in the production player. The engine is pre-launch, and its publishing is gated on measured quality.
-
-- Role: Built the engine, the authoring app, the console integration and the player playback, directing AI coding agents
-- Dates: September 2025 to present
-- Stack: Vision-language models, neural text-to-speech (TTS), React, TypeScript, Vite, WebSocket, HLS, auto-scaling GPUs
-- Status: Pre-launch
-- Proof: Private employer code
-
-### The problem
-
-Audio description is a narration track that tells blind and low-vision viewers what is on screen: who is speaking, what a slide or a vote tally shows. Writing it by hand for hours of public meetings is slow, so meeting video rarely has it. AI can write fluent descriptions, but in a government meeting a wrong name or a misread vote is worse than no description, so accuracy has to be measured, not assumed.
-
-### What Erik built
-
-- **The engine:** an AI audio-description engine for government meeting video (vision-language models, cross-model verification, neural text-to-speech) on auto-scaling GPUs, with measurement-gated publishing.
-- **The research behind it:** precision-first automatic audio description for legislative video, which more than doubled essential-event coverage on a 9.8-hour gold set while keeping name accuracy around 90%.
-- **AD Studio:** a React/TypeScript timeline editor for authoring audio descriptions, with HLS playback, automatic scene detection and streaming AI description generation.
-- **Integration:** he integrated the audio-description product into the broadcast operations console and the legacy publishing pipeline, so descriptions are triggered automatically and their status streams live to operators.
-- **Playback:** audio-description playback for blind and low-vision viewers in the [production video player](https://erikbahena.github.io/work/accessible-hls-player).
-- **Accessibility in the tools themselves:** a WCAG 2.2 / Section 508-audited web app and a caption renderer with the FCC caption-display settings.
-
-[Diagram: Diagram of the AI audio-description engine]
-
-The description engine's stages, in order.
-
-### Results
-
-- Research: essential-event coverage more than doubled on a 9.8-hour gold set, with name accuracy around 90%.
-- Status: pre-launch. The engine, authoring app, console integration and player playback are built.
-
-### Hard parts and decisions
-
-#### Precision first
-
-The research optimized for descriptions that are right over descriptions that are many: coverage of essential events went up while name accuracy stayed around 90%.
-
-#### Publishing waits for measurement
-
-Each description is checked by a second model, and publishing is gated on measured quality rather than switched on by default.
-
-### Related work
-
-- [Embeddable HLS video player](https://erikbahena.github.io/work/accessible-hls-player)
-- [On-prem GPU Kubernetes cluster and CI](https://erikbahena.github.io/work/gpu-kubernetes-platform)
-
-Canonical URL: https://erikbahena.github.io/work/ai-audio-description
 Last updated: 2026-12-18
 
 ---
@@ -642,40 +587,6 @@ Vision models can misread a photographed page. Two models read the same vet list
 - [Embeddable HLS video player](https://erikbahena.github.io/work/accessible-hls-player)
 
 Canonical URL: https://erikbahena.github.io/work/herd-management-app
-Last updated: 2026-12-18
-
----
-
-## Rust live-video engine
-
-Erik Bahena designed and built a horizontally scalable live-video engine in Rust and GStreamer at Invintus Media. It is pre-launch: every figure on this page comes from testing.
-
-- Role: Designed and built it, directing AI coding agents
-- Dates: 2026
-- Stack: Rust, GStreamer, NVIDIA NVENC, HLS, WebRTC (WHEP), RTMP, SRT, Kubernetes
-- Status: Pre-launch, in testing
-- Proof: Private employer code
-
-### The problem
-
-A live-video platform has to take feeds in from encoders, produce adaptive-bitrate HLS for viewers and low-latency previews, and keep every stream running when a server fails.
-
-### What Erik built
-
-He designed and built a horizontally scalable live-video engine in Rust and GStreamer: RTMP/SRT ingest, GPU adaptive-bitrate HLS, WebRTC previews, and a Kubernetes fleet with automatic failover. It is now in pre-launch testing.
-
-### Results from testing
-
-- **Failover:** live-stream failover between servers lets HLS viewers continue without a reload; in testing, a failed node's streams are rebuilt elsewhere in about 10 seconds.
-- **Previews:** low-latency WebRTC (WHEP) preview fan-out at under 0.5% of a CPU core per viewer and ~150 ms from connect to first frame.
-- **GPU capacity:** he root-caused a GPU transcoding ceiling, misattributed to NVENC session limits, to file-descriptor exhaustion, lifting a test node from ~10 to 15+ concurrent encodes.
-
-### Related work
-
-- [Live video transcoding service](https://erikbahena.github.io/work/live-hls-transcoder)
-- [On-prem GPU Kubernetes cluster and CI](https://erikbahena.github.io/work/gpu-kubernetes-platform)
-
-Canonical URL: https://erikbahena.github.io/work/rust-live-video-engine
 Last updated: 2026-12-18
 
 ---
