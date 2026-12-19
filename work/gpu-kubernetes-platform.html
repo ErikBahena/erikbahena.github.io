@@ -12,7 +12,7 @@
 <meta name="theme-color" content="#f1f1ef" media="(prefers-color-scheme: light)">
 <meta name="theme-color" content="#1b1a1a" media="(prefers-color-scheme: dark)">
 <link rel="preload" href="/assets/atkinson-hyperlegible-next.18b2a1a39a.woff2" as="font" type="font/woff2" crossorigin>
-<link rel="stylesheet" href="/assets/site.2c8271255c.css">
+<link rel="stylesheet" href="/assets/site.7fdccfb5fd.css">
 <link rel="icon" href="/favicon.ico" sizes="16x16 32x32 48x48">
 <link rel="apple-touch-icon" href="/apple-touch-icon.png">
 <link rel="describedby" href="/llms.txt">
@@ -276,7 +276,7 @@
 </head>
 <body class="t-case-study">
 <a class="skip" href="#main">Skip to content</a>
-<header class="site-header"><a class="wordmark" href="/">Erik Bahena</a><nav aria-label="Main"><ul><li><a href="/about">About</a></li><li><a href="/work">Work</a></li><li><a href="/contact">Contact</a></li></ul></nav></header>
+<header class="site-header"><a class="wordmark" href="/">Erik Bahena</a><nav aria-label="Main"><ul><li><a href="/about">About</a></li><li><a href="/work">Work</a></li><li><a href="/resume">Résumé</a></li><li><a href="/contact">Contact</a></li></ul></nav></header>
 <main id="main" tabindex="-1">
 <nav class="crumbs" aria-label="Breadcrumb"><ol><li><a href="/">Home</a></li><li><a href="/work">Work</a></li><li aria-current="page">On-prem GPU Kubernetes cluster and CI</li></ol></nav><header class="page-head"><h1>On-prem GPU Kubernetes cluster and CI</h1><p class="lede">Erik Bahena built and operates GitOps for Invintus Media's on-prem Kubernetes (K3s) GPU cluster with eight NVIDIA V100s, and cut a Kubernetes CI policy-check gate from 31 minutes to under 30 seconds without removing any checks.</p></header><dl class="facts"><dt>Role</dt><dd>Built and operates the cluster's GitOps; built CI for the media engine and its platform</dd><dt>Dates</dt><dd>July 2026 to present</dd><dt>Stack</dt><dd>Kubernetes (K3s), Argo CD, Kustomize, Traefik, cert-manager, KEDA, Kueue, NetworkPolicy, NVIDIA V100</dd><dt>Scale</dt><dd>8× NVIDIA V100 GPUs</dd><dt>Status</dt><dd>Cluster in production; the CI work serves systems in pre-launch testing</dd><dt>Proof</dt><dd>Private employer code</dd></dl><div class="prose"><h2>The problem</h2>
 <p>Speech recognition, audio description and other AI workloads need GPUs, and work for them arrives unevenly, so GPUs reserved for one job sit idle while other jobs wait. An on-prem cluster also has no cloud provider behind it: certificates, backups, alerting and disaster recovery are the team's job. And as the systems on it grow, their CI checks grow too, until waiting for them slows every change.</p>

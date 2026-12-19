@@ -12,7 +12,7 @@
 <meta name="theme-color" content="#f1f1ef" media="(prefers-color-scheme: light)">
 <meta name="theme-color" content="#1b1a1a" media="(prefers-color-scheme: dark)">
 <link rel="preload" href="/assets/atkinson-hyperlegible-next.18b2a1a39a.woff2" as="font" type="font/woff2" crossorigin>
-<link rel="stylesheet" href="/assets/site.2c8271255c.css">
+<link rel="stylesheet" href="/assets/site.7fdccfb5fd.css">
 <link rel="icon" href="/favicon.ico" sizes="16x16 32x32 48x48">
 <link rel="apple-touch-icon" href="/apple-touch-icon.png">
 <link rel="describedby" href="/llms.txt">
@@ -276,7 +276,7 @@
 </head>
 <body class="t-case-study">
 <a class="skip" href="#main">Skip to content</a>
-<header class="site-header"><a class="wordmark" href="/">Erik Bahena</a><nav aria-label="Main"><ul><li><a href="/about">About</a></li><li><a href="/work">Work</a></li><li><a href="/contact">Contact</a></li></ul></nav></header>
+<header class="site-header"><a class="wordmark" href="/">Erik Bahena</a><nav aria-label="Main"><ul><li><a href="/about">About</a></li><li><a href="/work">Work</a></li><li><a href="/resume">Résumé</a></li><li><a href="/contact">Contact</a></li></ul></nav></header>
 <main id="main" tabindex="-1">
 <nav class="crumbs" aria-label="Breadcrumb"><ol><li><a href="/">Home</a></li><li><a href="/work">Work</a></li><li aria-current="page">Live video transcoding service</li></ol></nav><header class="page-head"><h1>Live video transcoding service</h1><p class="lede">Erik Bahena has owned a production live-video transcoding service at Invintus Media since 2023, shipping ~100 releases that turn encoder feeds into multi-bitrate HLS for public-sector broadcasts.</p></header><dl class="facts"><dt>Role</dt><dd>Owner of the service</dd><dt>Dates</dt><dd>June 2023 to present</dd><dt>Stack</dt><dd>Node.js, TypeScript, FFmpeg, x264, AWS Auto Scaling</dd><dt>Scale</dt><dd>~100 releases over 3+ years</dd><dt>Status</dt><dd>Production</dd><dt>Proof</dt><dd>Private employer code</dd></dl><div class="prose"><h2>The problem</h2>
 <p>Public meetings and broadcasts reach the platform as live feeds from encoders. Viewers watch on phones, laptops and slow connections, so every feed has to be transcoded in real time into an HLS ladder: the same picture at several resolutions and bitrates, which the player switches between as the connection changes. Two things decide how that feels to a viewer: how long a stream takes to go live, and how good the low-resolution renditions look, because they are what people on weak connections see.</p>
