@@ -21,6 +21,7 @@ Around the rewrite he built:
 - **Accessibility:** he led the player's accessibility remediation toward WCAG 2.1 AA, and built audio-description playback for blind and low-vision viewers.
 - **Clips and scrubbing:** browser-side video clipping and MP4 download (frame-accurate, no server transcode) and fast HLS thumbnail scrubbing. The clipping runs on his open-source library, [toMp4.js](https://erikbahena.github.io/work/tomp4).
 - **Theme Builder:** a customer-facing Theme Builder for the embeddable player, with design-token theming across the shadow-DOM boundary, a live preview on the real player, and safe bulk application across a customer's players.
+- **Video ads:** the player's client-side VMAP/VAST ad system: pre-, mid- and post-roll ads with skip, click-through and quartile tracking.
 - **Earlier player work (2022 to 2024):** viewer analytics, live/break state handling and adaptive quality selection.
 
 ## Results
